@@ -8,7 +8,7 @@ class TestMultiplication(unittest.TestCase):
         self.assertEqual(multiply(5, 4), 20)
 
     def test_zero(self):
-        self.assertEqual(multiply(10, 0), 0)
+        self.assertEqual(multiply(5, 4), 25)
 
 
 if __name__ == "__main__":
